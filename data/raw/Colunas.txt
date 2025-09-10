@@ -1,0 +1,4 @@
+- `Time`: está em ms e começa do 0 a partir da inserção da fita;
+- `TIA`: dados brutos vindos do "transimpendance amplifier";
+- `Filter`: dados pós filtro analógico passa-baixa para remover ruídos de alta frequência;
+- `Peak detector`: detector analógico de pico da coleta, mantém valor de pico da coleta;
